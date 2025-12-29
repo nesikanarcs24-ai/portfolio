@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Nesikan A R | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #222;
+            overflow-x: hidden;
+        }
+
+        /* Navbar */
+        header {
+            background: #111;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar {
+            max-width: 1200px;
+            margin: auto;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #fff;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+        }
+
+        .nav-links li {
+            margin-left: 20px;
+        }
+
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .nav-links a:hover {
+            color: #00adb5;
+        }
+
+        /* Home */
+        .home {
+            height: 100vh;
+            width: 100%;
+            background: linear-gradient(135deg, #00adb5, #393e46);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #fff;
+        }
+
+        .home-content h1 {
+            font-size: 3rem;
+        }
+
+        .home-content span {
+            color: #ffd369;
+        }
+
+        .tagline {
+            margin: 10px 0;
+            font-style: italic;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 25px;
+            background: #ffd369;
+            color: #000;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 20px;
+        }
+
+        section > * {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        /* Skills */
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-card {
+            background: #f4f4f4;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* Education */
+        .edu-card {
+            background: #f4f4f4;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+
+        /* Achievements & Goals */
+        .achievements,
+        .goals {
+            text-align: center;
+        }
+
+        .achievements ul,
+        .goals ul {
+            max-width: 600px;
+            margin: auto;
+        }
+
+        .achievements li,
+        .goals li {
+            margin-bottom: 10px;
+        }
+
+        /* Contact */
+        .contact {
+            text-align: center;
+        }
+
+        .contact a {
+            color: #00adb5;
+            text-decoration: none;
+        }
+
+        /* Footer */
+        footer {
+            background: #111;
+            color: #fff;
+            text-align: center;
+            padding: 15px 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .nav-links {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .nav-links li {
+                margin: 10px 0;
+            }
+
+            .home-content h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">Nesikan A R</h2>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="home">
+    <div class="home-content">
+        <h1>Hi, I'm <span>Nesikan A R</span></h1>
+        <p>Second-Year Computer Science Engineering Student</p>
+        <p class="tagline">Targeting Tier-1 Deep-Tech Roles by 2026</p>
+        <a href="#contact" class="btn">Contact Me</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a second-year Computer Science Engineering student at Bannari Amman Institute of Technology, focused on building industry-ready systems,
+     developing AI/ML solutions, and continuously improving performance through practical learning.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Core Technical Skills</h2>
+    <div class="skills-container">
+        <div class="skill-card">
+            <h3>Programming</h3>
+            <p>C (Level 2)</p>
+            <p>Python (Basics)</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Domains</h3>
+            <p>UI/UX</p>
+            <p>leadership</p>
+            <p>forentend Development</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Tools</h3>
+            <p>Git</p>
+            <p>Mysql</p>
+        </div>
+    </div>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <div class="edu-card">
+        <h3>Bachelor of Engineering – CSE</h3>
+        <p>Bannari Amman Institute of Technology</p>
+        <p>Batch: 2024 – 2028</p>
+        <p>CGPA: 6.0 / 10</p>
+    </div>
+
+    <div class="edu-card">
+        <h3>Schooling</h3>
+        <p>bharathi matric higher sec school</p>
+    </div>
+</section>
+
+<section class="achievements">
+    <h2>Achievements</h2>
+    <ul>
+        <li>Completed 30+ coding problems on LeetCode</li>
+        <li>Consistent practice in problem-solving</li>
+    </ul>
+    <a href="https://www.linkedin.com/in/nesikan-a-r-3a118632b/" class="btn">LinkedIn</a>
+</section>
+
+<section class="goals">
+    <h2>Skill Development Goals</h2>
+    <ul>
+        <li>AI/ML and Python projects</li>
+        <li>Internships and industry exposure</li>
+        <li>Certifications (NPTEL, Coursera, AWS)</li>
+    </ul>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Email: nesikanar.cs24@bitsathy.ac.in</p>
+    <p>Phone: +91 7010836780</p>
+    <p>Location: dharmapuri, Tamil Nadu</p>
+</section>
+
+<footer>
+    <p>© 2025 Nesikan A R| Software Engineer Portfolio</p>
+</footer>
+
+</body>
+</html>
